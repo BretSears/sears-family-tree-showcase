@@ -34,13 +34,17 @@ If you clone it, run `python3 build.py`. That writes `dist/index.html` from the 
 
 ## Screenshots
 
-The wheel, tree, world map and Clanranald shots have names, dates and place labels pixelated. The Scotland close-up is left clear because it only shows ancestors from the 1700s and early 1800s.
+The wheel, tree and world map shots have names, dates and place labels pixelated. The Scotland close-up and the Clanranald page are left clear because they only cover ancestors from centuries ago.
 
 <p>
 <img src="screenshots/game-hero.jpg" alt="A rendered character in a blue coat and tartan sash raising a sword in front of a stone chapel" width="480">
 </p>
 
-**The Game tab and Finlaggan.** A 3D walk-through of Finlaggan on Islay. You can play it here: [finlaggan-3d.surge.sh](https://finlaggan-3d.surge.sh).
+**The Game tab and Finlaggan.** A 3D walk-through of Finlaggan on Islay. You can play it here: [finlaggan-3d.surge.sh](https://finlaggan-3d.surge.sh). On the site, the Game tab opens with this intro: you play Roderick III of Clanranald arriving at Finlaggan in 1450.
+
+<p>
+<img src="screenshots/site-game.jpg" alt="The Game tab of the family-tree site: a Highland chief raising a sword before a carved stone gateway, under the heading Seat of the Lords of the Isles, Finlaggan, Islay, 1450" width="360">
+</p>
 
 <p>
 <img src="screenshots/game-path.jpg" alt="In-game view down a cobbled path toward the Great Hall, kitchens, and royal jetty at Finlaggan" width="360">
@@ -48,7 +52,7 @@ The wheel, tree, world map and Clanranald shots have names, dates and place labe
 <img src="screenshots/game-aerial.jpg" alt="Aerial map of the Finlaggan islands with labels for the chapel, town street, great hall, kitchens, and royal jetty" width="360">
 </p>
 
-**The family site.** The Story tab opens on a short essay, Gaelic Heritage. The live tree, map and Clanranald pages list every person and pin; those names, dates and labels are pixelated below. What's left is the layout: the essay and the current bottom nav, a blue and green ancestry wheel, the box-tree view of the same data, a satellite map of the North Atlantic, and the Clanranald line as a scroll of cards.
+**The family site.** The Story tab opens on a short essay, Gaelic Heritage. The live tree and map list every person and pin; those names, dates and labels are pixelated below. What's left is the layout: the essay and the current bottom nav, a blue and green ancestry wheel, the box-tree view of the same data, a satellite map of the North Atlantic, and the Clanranald line traced back to Somerled and about the year 1000. The Share tab lets relatives send stories, photos and corrections straight to me.
 
 <p>
 <img src="screenshots/site-gaelic-heritage.jpg" alt="The Story tab of the family-tree site, showing the Gaelic Heritage essay under the Sears Family Tree header, with the current bottom nav: Story, Map, Tree, Game, Clanranald, Gallery and Share" width="360">
@@ -63,12 +67,16 @@ The wheel, tree, world map and Clanranald shots have names, dates and place labe
 <p>
 <img src="screenshots/site-wheel.jpg" alt="The family-tree website ancestry wheel, with personal names pixelated, showing the blue father's-side and green mother's-side halves, the Chart/Tree/List controls, and the current bottom nav" width="280">
 <img src="screenshots/site-map.jpg" alt="The family-tree website satellite map, with place labels pixelated, showing the North Atlantic, the Satellite, Jump to and Filters controls, and pin clusters in Nova Scotia and in Scotland and Ireland" width="280">
-<img src="screenshots/site-clanranald.jpg" alt="The Clanranald page of the family-tree website, with personal names, dates and places pixelated, showing generation cards and the Clanranald tab selected in the bottom nav" width="280">
+<img src="screenshots/site-clanranald.jpg" alt="The Clanranald page of the family-tree website, tracing the line from James Baillie MacDonald back through the chiefs of Clanranald and the Lords of the Isles to Somerled and about the year 1000" width="280">
 </p>
 
 <p>
 <img src="screenshots/site-tree.jpg" alt="The family-tree website box-tree view, with personal names and family-line labels pixelated, showing four branching trees and the Chart/Tree/List controls" width="280">
 <img src="screenshots/site-wheel-desktop.jpg" alt="Desktop view of the ancestry wheel, with personal names pixelated, showing the blue and green halves and the Chart/Tree/List controls" width="480">
+</p>
+
+<p>
+<img src="screenshots/site-share.jpg" alt="The Share your info page of the family-tree site, a form for relatives to send a story, photo, document or correction about direct ancestors" width="360">
 </p>
 
 ## How it's built
