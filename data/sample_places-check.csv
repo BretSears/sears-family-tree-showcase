@@ -1,0 +1,5 @@
+place_as_recorded,modern_name_or_identification,level,confidence,lat,lon,on_map,representation,feature_id,categories,reason
+Sample Harbour,A fictional harbour,village,confirmed,10.10,10.05,yes,pin,sample-harbour,origin|other,On the map as a pin.
+Sample Parish,A fictional parish,parish,probable,10.20,10.15,yes,pin,sample-parish,residence,On the map as a pin.
+Old County,A fictional county,county,probable,10.40,10.30,yes,general-area,old-county,other,On the map as a shaded or dashed general area.
+Alias Harbour,Same place as Sample Harbour,village,confirmed,10.10,10.05,yes,pin,sample-harbour,origin|other,On the map as a pin.

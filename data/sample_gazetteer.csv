@@ -1,0 +1,5 @@
+place_as_recorded,modern_name_or_identification,level,confidence,lat,lon,people_and_events,note
+Sample Harbour,A fictional harbour,village,confirmed,10.10,10.05,slots 6 and 12 (sample immigrant origin),Fictional row for the showcase pipeline.
+Sample Parish,A fictional parish,parish,probable,10.20,10.15,slot 4 lived here (sample),Fictional row.
+Old County,A fictional county,county,probable,10.40,10.30,general area for sample origins,Fictional county-scale area, drawn as a shaded ring.
+Alias Harbour,Same place as Sample Harbour,village,confirmed,10.10,10.05,alias of Sample Harbour,Merged with Sample Harbour in the sample MERGE_GROUPS.

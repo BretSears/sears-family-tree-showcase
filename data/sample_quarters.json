@@ -1,0 +1,34 @@
+[
+  {
+    "id": "line-a",
+    "root": 4,
+    "title": "Line A (sample)",
+    "short": "Line A",
+    "html": "<p>Sample quarter card. The live site holds real family stories here; they are not in this repository.</p>",
+    "imgs": []
+  },
+  {
+    "id": "line-b",
+    "root": 5,
+    "title": "Line B (sample)",
+    "short": "Line B",
+    "html": "<p>Sample quarter card. Fictional.</p>",
+    "imgs": []
+  },
+  {
+    "id": "line-c",
+    "root": 6,
+    "title": "Line C (sample)",
+    "short": "Line C",
+    "html": "<p>Sample quarter card. Fictional.</p>",
+    "imgs": []
+  },
+  {
+    "id": "line-d",
+    "root": 7,
+    "title": "Line D (sample)",
+    "short": "Line D",
+    "html": "<p>Sample quarter card. Fictional.</p>",
+    "imgs": []
+  }
+]
