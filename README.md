@@ -34,7 +34,7 @@ If you clone it, run `python3 build.py`. That writes `dist/index.html` from the 
 
 ## Screenshots
 
-The wheel and map shots have names and place labels pixelated, so no family details are readable.
+The wheel, tree, world map and Clanranald shots have names, dates and place labels pixelated. The Scotland close-up is left clear because it only shows ancestors from the 1700s and early 1800s.
 
 <p>
 <img src="screenshots/game-hero.jpg" alt="A rendered character in a blue coat and tartan sash raising a sword in front of a stone chapel" width="480">
@@ -48,11 +48,27 @@ The wheel and map shots have names and place labels pixelated, so no family deta
 <img src="screenshots/game-aerial.jpg" alt="Aerial map of the Finlaggan islands with labels for the chapel, town street, great hall, kitchens, and royal jetty" width="360">
 </p>
 
-**The wheel and the map.** The live charts list every person and pin; those names and labels are pixelated below. What's left is the layout: a gold and navy fan chart, and a world map with filters for region and kind of event.
+**The family site.** The Story tab opens on a short essay, Gaelic Heritage. The live tree, map and Clanranald pages list every person and pin; those names, dates and labels are pixelated below. What's left is the layout: the essay and the current bottom nav, a blue and green ancestry wheel, the box-tree view of the same data, a satellite map of the North Atlantic, and the Clanranald line as a scroll of cards.
 
 <p>
-<img src="screenshots/site-wheel.png" alt="The family-tree website wheel chart, with personal names pixelated, showing the navy and gold halves and the List/Chart controls" width="280">
-<img src="screenshots/site-map.png" alt="The family-tree website map, with place labels pixelated, showing filters for World, Scotland, Ireland, Nova Scotia and for origins, births, marriages, homes and deaths" width="280">
+<img src="screenshots/site-gaelic-heritage.jpg" alt="The Story tab of the family-tree site, showing the Gaelic Heritage essay under the Sears Family Tree header, with the current bottom nav: Story, Map, Tree, Game, Clanranald, Gallery and Share" width="360">
+</p>
+
+**The map, up close.** Jumping to Scotland shows the West Highland places the family came from, and tapping a place opens its stories from the records, here 18th-century ancestors leaving Kintail for Nova Scotia in 1811.
+
+<p>
+<img src="screenshots/site-map-scotland.jpg" alt="The family-tree map zoomed on the West Highlands of Scotland, with a Kintail popup listing births and an 1811 emigration to Nova Scotia, and pins at Knoydart, Morar, Arisaig, Glenfinnan, Moidart and Fort William" width="360">
+</p>
+
+<p>
+<img src="screenshots/site-wheel.jpg" alt="The family-tree website ancestry wheel, with personal names pixelated, showing the blue father's-side and green mother's-side halves, the Chart/Tree/List controls, and the current bottom nav" width="280">
+<img src="screenshots/site-map.jpg" alt="The family-tree website satellite map, with place labels pixelated, showing the North Atlantic, the Satellite, Jump to and Filters controls, and pin clusters in Nova Scotia and in Scotland and Ireland" width="280">
+<img src="screenshots/site-clanranald.jpg" alt="The Clanranald page of the family-tree website, with personal names, dates and places pixelated, showing generation cards and the Clanranald tab selected in the bottom nav" width="280">
+</p>
+
+<p>
+<img src="screenshots/site-tree.jpg" alt="The family-tree website box-tree view, with personal names and family-line labels pixelated, showing four branching trees and the Chart/Tree/List controls" width="280">
+<img src="screenshots/site-wheel-desktop.jpg" alt="Desktop view of the ancestry wheel, with personal names pixelated, showing the blue and green halves and the Chart/Tree/List controls" width="480">
 </p>
 
 ## How it's built
@@ -69,6 +85,12 @@ The code here is a sanitized snapshot of that pipeline. I directed the work; I d
 ## Films
 
 I also made historically accurate, AI-narrated short films about the ancestors, including one about the crossing from Scotland to Nova Scotia. The film files are not in this repository.
+
+<p>
+<img src="screenshots/site-film.jpg" alt="The Story tab of the family-tree site with the Boyd Crossing film player, a cabin by a river in Nova Scotia, above the opening of The Acts" width="360">
+</p>
+
+The Boyd Crossing film follows a family on the Dove of Aberdeen from Fort William to Pictou in 1801, set to public-domain pipe music.
 
 ## Access
 
