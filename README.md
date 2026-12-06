@@ -8,7 +8,7 @@ An interactive family-tree website I built by directing AI tools, together with 
 
 ## What it is
 
-I'm Bret Sears, from Saint John, New Brunswick. I'm not a traditional programmer. I shaped the site, the research questions, and the way the story is told, and I directed AI assistants — Grok Bot, a few specialist bots (including Fergus, my ancestry bot), and Grok Imagine for artwork and film — to write the code, build the maps, and produce the films.
+I'm Bret Sears, from Saint John, New Brunswick. I have a bachelor's degree in information systems from St. Francis Xavier University, but I'm not a traditional programmer. I shaped the site, the research questions, and the way the story is told, and I directed AI assistants — Grok Bot, a few specialist bots (including Fergus, my ancestry bot), and Grok Imagine for artwork and film — to write the code, build the maps, and produce the films.
 
 The live site brings together:
 
@@ -34,49 +34,68 @@ If you clone it, run `python3 build.py`. That writes `dist/index.html` from the 
 
 ## Screenshots
 
-The wheel, tree and world map shots have names, dates and place labels pixelated. The Scotland close-up and the Clanranald page are left clear because they only cover ancestors from centuries ago.
+These follow the site's own bottom menu, left to right. The wheel, tree and world map shots have names, dates and place labels pixelated. The Scotland close-up and the Clanranald page are left clear because they only cover ancestors from centuries ago.
+
+### Story
+
+The Story tab opens on a short essay, Gaelic Heritage, followed by the films and the five acts of the family's story.
 
 <p>
-<img src="screenshots/game-hero.jpg" alt="A rendered character in a blue coat and tartan sash raising a sword in front of a stone chapel" width="480">
+<img src="screenshots/site-gaelic-heritage.jpg" alt="The Story tab of the family-tree site, showing the Gaelic Heritage essay under the Sears Family Tree header, with the bottom nav: Story, Map, Tree, Game, Clanranald, Gallery and Share" width="360">
+<img src="screenshots/site-film.jpg" alt="The Story tab with the Boyd Crossing film player, a cabin by a river in Nova Scotia, above the opening of The Acts" width="360">
 </p>
 
-**The Game tab and Finlaggan.** A 3D walk-through of Finlaggan on Islay. You can play it here: [finlaggan-3d.surge.sh](https://finlaggan-3d.surge.sh). On the site, the Game tab opens with this intro: you play Roderick III of Clanranald arriving at Finlaggan in 1450.
+The Boyd Crossing film follows a family on the Dove of Aberdeen from Fort William to Pictou in 1801, set to public-domain pipe music.
+
+### Map
+
+Jumping to Scotland shows the West Highland places the family came from. Tapping a place opens its stories from the records, here 18th-century ancestors leaving Kintail for Nova Scotia in 1811. Zoomed out, the satellite map spans the North Atlantic.
 
 <p>
-<img src="screenshots/site-game.jpg" alt="The Game tab of the family-tree site: a Highland chief raising a sword before a carved stone gateway, under the heading Seat of the Lords of the Isles, Finlaggan, Islay, 1450" width="360">
+<img src="screenshots/site-map-scotland.jpg" alt="The family-tree map zoomed on the West Highlands of Scotland, with a Kintail popup listing births and an 1811 emigration to Nova Scotia, and pins at Knoydart, Morar, Arisaig, Glenfinnan, Moidart and Fort William" width="360">
+<img src="screenshots/site-map.jpg" alt="The family-tree website satellite map, with place labels pixelated, showing the North Atlantic, the Satellite, Jump to and Filters controls, and pin clusters in Nova Scotia, Scotland and Ireland" width="280">
 </p>
 
+### Tree
+
+A blue and green ancestry wheel (father's side and mother's side) and a box-tree view, both drawn from the same person list.
+
+<p>
+<img src="screenshots/site-wheel.jpg" alt="The ancestry wheel, with personal names pixelated, showing the blue and green halves, the Chart/Tree/List controls, and the bottom nav" width="280">
+<img src="screenshots/site-tree.jpg" alt="The box-tree view, with personal names and family-line labels pixelated, showing four branching trees and the Chart/Tree/List controls" width="280">
+</p>
+<p>
+<img src="screenshots/site-wheel-desktop.jpg" alt="Desktop view of the ancestry wheel, with personal names pixelated" width="480">
+</p>
+
+### Game
+
+The Game tab opens a 3D walk-through of Finlaggan on Islay, the seat of the Lords of the Isles. You play Roderick III of Clanranald arriving in 1450. Anyone can play it here: [finlaggan-3d.surge.sh](https://finlaggan-3d.surge.sh).
+
+<p>
+<img src="screenshots/site-game.jpg" alt="The Game tab intro: a Highland chief raising a sword before a carved stone gateway, under the heading Seat of the Lords of the Isles, Finlaggan, Islay, 1450" width="360">
+<img src="screenshots/game-hero.jpg" alt="A rendered character in a blue coat and tartan sash raising a sword in front of a stone chapel" width="360">
+</p>
 <p>
 <img src="screenshots/game-path.jpg" alt="In-game view down a cobbled path toward the Great Hall, kitchens, and royal jetty at Finlaggan" width="360">
 <img src="screenshots/game-chapel.jpg" alt="A character standing with a sword at the chapel door, with an Open the door button" width="360">
 <img src="screenshots/game-aerial.jpg" alt="Aerial map of the Finlaggan islands with labels for the chapel, town street, great hall, kitchens, and royal jetty" width="360">
 </p>
 
-**The family site.** The Story tab opens on a short essay, Gaelic Heritage. The live tree and map list every person and pin; those names, dates and labels are pixelated below. What's left is the layout: the essay and the current bottom nav, a blue and green ancestry wheel, the box-tree view of the same data, a satellite map of the North Atlantic, and the Clanranald line traced back to Somerled and about the year 1000. The Share tab lets relatives send stories, photos and corrections straight to me.
+### Clanranald
+
+The Clanranald line, traced from James "Baillie" MacDonald back through the chiefs of Clanranald and the Lords of the Isles to Somerled and about the year 1000. Each step is marked with how strong the evidence is.
 
 <p>
-<img src="screenshots/site-gaelic-heritage.jpg" alt="The Story tab of the family-tree site, showing the Gaelic Heritage essay under the Sears Family Tree header, with the current bottom nav: Story, Map, Tree, Game, Clanranald, Gallery and Share" width="360">
+<img src="screenshots/site-clanranald.jpg" alt="The Clanranald page, tracing the line from James Baillie MacDonald back through the chiefs of Clanranald and the Lords of the Isles to Somerled and about the year 1000" width="360">
 </p>
 
-**The map, up close.** Jumping to Scotland shows the West Highland places the family came from, and tapping a place opens its stories from the records, here 18th-century ancestors leaving Kintail for Nova Scotia in 1811.
+### Share
+
+Relatives can send stories, photos, documents and corrections about direct ancestors straight to me.
 
 <p>
-<img src="screenshots/site-map-scotland.jpg" alt="The family-tree map zoomed on the West Highlands of Scotland, with a Kintail popup listing births and an 1811 emigration to Nova Scotia, and pins at Knoydart, Morar, Arisaig, Glenfinnan, Moidart and Fort William" width="360">
-</p>
-
-<p>
-<img src="screenshots/site-wheel.jpg" alt="The family-tree website ancestry wheel, with personal names pixelated, showing the blue father's-side and green mother's-side halves, the Chart/Tree/List controls, and the current bottom nav" width="280">
-<img src="screenshots/site-map.jpg" alt="The family-tree website satellite map, with place labels pixelated, showing the North Atlantic, the Satellite, Jump to and Filters controls, and pin clusters in Nova Scotia and in Scotland and Ireland" width="280">
-<img src="screenshots/site-clanranald.jpg" alt="The Clanranald page of the family-tree website, tracing the line from James Baillie MacDonald back through the chiefs of Clanranald and the Lords of the Isles to Somerled and about the year 1000" width="280">
-</p>
-
-<p>
-<img src="screenshots/site-tree.jpg" alt="The family-tree website box-tree view, with personal names and family-line labels pixelated, showing four branching trees and the Chart/Tree/List controls" width="280">
-<img src="screenshots/site-wheel-desktop.jpg" alt="Desktop view of the ancestry wheel, with personal names pixelated, showing the blue and green halves and the Chart/Tree/List controls" width="480">
-</p>
-
-<p>
-<img src="screenshots/site-share.jpg" alt="The Share your info page of the family-tree site, a form for relatives to send a story, photo, document or correction about direct ancestors" width="360">
+<img src="screenshots/site-share.jpg" alt="The Share your info page, a form for relatives to send a story, photo, document or correction about direct ancestors" width="360">
 </p>
 
 ## How it's built
@@ -92,13 +111,7 @@ The code here is a sanitized snapshot of that pipeline. I directed the work; I d
 
 ## Films
 
-I also made historically accurate, AI-narrated short films about the ancestors, including one about the crossing from Scotland to Nova Scotia. The film files are not in this repository.
-
-<p>
-<img src="screenshots/site-film.jpg" alt="The Story tab of the family-tree site with the Boyd Crossing film player, a cabin by a river in Nova Scotia, above the opening of The Acts" width="360">
-</p>
-
-The Boyd Crossing film follows a family on the Dove of Aberdeen from Fort William to Pictou in 1801, set to public-domain pipe music.
+I also made historically accurate, AI-narrated short films about the ancestors, including the Boyd Crossing film shown above. The film files are not in this repository.
 
 ## Access
 
