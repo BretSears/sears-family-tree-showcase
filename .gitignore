@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.Python
+dist/
+.env
+HOST-LOGIN.txt
+SITE-PASSWORD.txt
+.staticrypt.json
+.photo-key
+.DS_Store
+__pycache__/

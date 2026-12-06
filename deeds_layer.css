@@ -1,0 +1,25 @@
+/* Showcase copy of the deed-lot layer styles. No family data. */
+/*DEEDS-CSS-START*/
+.deed-pin{width:16px;height:16px;border-radius:3px;background:#E0A526;border:2px solid #fff;box-shadow:0 0 0 1px #8A5A00,0 1px 4px rgba(0,0,0,.5);transform:rotate(18deg);margin:1px}
+.deedpop-wrap .leaflet-popup-content{max-width:270px;margin:12px 12px}
+.deedpop b{font-size:.98rem;display:block}.deedpop .dp-tag{display:block;color:#4A5068;margin:2px 0 8px;font-size:.74rem}
+.deedpop p{margin:0 0 8px;font-size:13px;line-height:1.4}
+.deedpop .dp-f{margin:0 0 6px;font-size:12.5px;line-height:1.38}.deedpop .dp-f dt{font-weight:700;color:#14213D;margin:6px 0 1px}.deedpop .dp-f dd{margin:0}
+.deedpop details{border-top:1px solid #E3E5EA;padding:5px 0}.deedpop summary{font-weight:600;font-size:12.5px;min-height:32px;display:flex;align-items:center;color:#14213D;cursor:pointer}
+.deedpop details p{font-size:12.5px}
+/* Basemap-specific pin/label contrast */
+#mapbox.basemap-sat .place-lab,#mapbox.basemap-sat .leaflet-tooltip.place-lab,
+#mapbox.basemap-streets .place-lab,#mapbox.basemap-streets .leaflet-tooltip.place-lab{
+  background:#fff;border:1px solid #14213D;box-shadow:0 0 0 1px #fff,0 1px 4px rgba(0,0,0,.55)
+}
+#mapbox.basemap-sat .pin,#mapbox.basemap-sat .deed-pin{box-shadow:0 0 0 2px #fff,0 1px 5px rgba(0,0,0,.65)}
+#mapbox.basemap-sat .leaflet-popup-content-wrapper{box-shadow:0 2px 14px rgba(0,0,0,.4)}
+#mapbox.basemap-sat{background:#1b1b1b}
+#mapbox.basemap-streets{background:#e6e0d0}
+#mapbox.basemap-relief{background:#cfd4da}
+
+#mapbox.basemap-sat ~ .mapbar .mtb-btn,
+#mapbox.basemap-streets ~ .mapbar .mtb-btn{box-shadow:0 0 0 1px #fff,0 1px 5px rgba(0,0,0,.45)}
+#mapbox.basemap-sat ~ .mapbar .mtb-menu,
+#mapbox.basemap-streets ~ .mapbar .mtb-menu{box-shadow:0 0 0 1px #fff,0 6px 22px rgba(0,0,0,.35)}
+/*DEEDS-CSS-END*/
